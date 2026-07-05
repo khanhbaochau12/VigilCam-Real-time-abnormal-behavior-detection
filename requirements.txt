@@ -1,0 +1,9 @@
+ultralytics>=8.2.0
+opencv-python>=4.8.0
+streamlit>=1.32.0
+numpy>=1.24
+Pillow>=10.0
+python-dotenv>=1.0
+lap>=0.5.12
+# Tuy chon: gui SMS canh bao
+# twilio>=8.6

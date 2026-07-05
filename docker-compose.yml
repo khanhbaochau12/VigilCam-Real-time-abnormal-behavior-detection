@@ -1,0 +1,12 @@
+services:
+  camera-ai:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      # Giu log canh bao + anh chup va model cache qua cac lan khoi dong lai
+      - ./data/outputs:/app/data/outputs
+      - ./models:/app/models
+    restart: unless-stopped   # tu khoi dong lai khi crash hoac may reboot
